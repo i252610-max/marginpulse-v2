@@ -1,0 +1,7 @@
+[project]
+name = "marginpulse-v2"
+version = "0.1.0"
+description = "Async FastAPI and PostgreSQL 16 service for e-commerce margin tracking"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
